@@ -3,6 +3,5 @@ node_modules
 dist
 target
 *.wasm
-.env
-.env.local
 # Cargo.lock is intentionally tracked — see README
+config.bat
